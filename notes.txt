@@ -1,0 +1,21 @@
+9-23-25 HOW TO OPEN TO GITHUB USING COMMAND LINE, GIT BASH
+
+
+. OPEN GIT BASH
+2. 2. QUICK COMMANDS
+3. HOW TO GET FROM POINT A TO POINT BE IN GIT BASH
+4. TYPE  (PRINT WORKING DIRECTORY) PWD
+5. 5. TYPE (LS) - List Storage
+6. 6.  type CHANGE DIRECTORY (CD) THEN SAY WHAT DIRECTORY YOU WANT TO GO TO: (documents)
+7. type (clear)  clears out the screen)
+8. (cd space ..) Means go back up one directory
+9. type: cd theowaf
+10. type (LS)
+11. type cd class7
+12. type ls
+13. Type cd aws
+14. Type ls
+15. Type cd homework
+16. Type cd (tab) auto complete
+17. how to create a file in folder (touch)  lizzo.txt
+18. how to remove a file (RM) Lizzo.txt
